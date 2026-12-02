@@ -21,6 +21,31 @@
 
 它的位置很窄：ERP 管车管单，企业微信 SCRM 做通用私域，这个项目只做「理解客户、唤醒客户」这一件事。
 
+## 界面
+
+<p align="center"><img src="docs/images/poster.jpg" width="360" alt="产品概览"></p>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/images/workbench.jpg" width="100%" alt="工作台"><br><sub><b>工作台</b> · 今天该跟谁，每人配一台车，一键写话术</sub></td>
+    <td align="center" width="50%"><img src="docs/images/customers.jpg" width="100%" alt="客户库"><br><sub><b>客户库</b> · 五层标签与画像摘要，按意向、断联天数筛选</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/vehicles.jpg" width="100%" alt="车源"><br><sub><b>车源</b> · 一句话录入、表格导入、粘贴识别，每台车 13 项信息</sub></td>
+    <td align="center"><img src="docs/images/vehicles-paste.jpg" width="100%" alt="粘贴一段话识别车源"><br><sub><b>粘贴一段话</b> · 模型抽出多台车，勾选后入库</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/match-by-vehicle.jpg" width="100%" alt="匹配中心"><br><sub><b>匹配中心</b> · 人找车 / 车找人，每条加减分都引客户原话</sub></td>
+    <td align="center"><img src="docs/images/scripts.jpg" width="100%" alt="话术"><br><sub><b>话术</b> · 6 场景 × 3 语气，一次三版，可改可收藏</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/images/customers-import.jpg" width="100%" alt="导入微信"><br><sub><b>导入微信</b> · 扫描本机微信只建索引，不读出聊天内容</sub></td>
+    <td align="center"><img src="docs/images/settings.jpg" width="100%" alt="设置"><br><sub><b>设置</b> · 多套模型配置，四类任务分别指定</sub></td>
+  </tr>
+</table>
+
+> 截图用虚构数据跑出，人名已做遮罩。
+
 ## 功能
 
 | 模块 | 能做什么 |
