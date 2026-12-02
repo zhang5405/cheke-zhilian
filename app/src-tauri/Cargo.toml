@@ -1,0 +1,52 @@
+[package]
+name = "cheke-zhilian"
+version = "0.1.1"
+description = "车客智联：二手车销售的存量客户唤醒工具"
+authors = ["车客智联"]
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[features]
+# 测试构建：正式版（release）里也认那几个测试用的环境变量（CHEKE_TEST_DATA_DIR 等），
+# 好在沙盘里验证打好的安装包。给用户的安装包不带它：`npm run tauri build` 就行。
+# 验证包：`npm run tauri build -- --features test-env`
+test-env = []
+
+[lib]
+# The `_lib` suffix may seem redundant but it is necessary
+# to make the lib name unique and wouldn't conflict with the bin name.
+# This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
+name = "cheke_zhilian_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+cc = "1"
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = "0.4"
+sha2 = "0.10"
+winreg = "0.55"
+# 加密的 SQLite（SQLCipher）。连 OpenSSL 一起从源码编译，需要完整的 Perl，
+# 见 .cargo\config.toml
+rusqlite = { version = "0.43", features = ["bundled-sqlcipher-vendored-openssl"] }
+ureq = { version = "3.5.2", default-features = false, features = ["native-tls", "json", "win-system-proxy"] }
+calamine = "0.39.0"
+encoding_rs = "0.8.44"
+tauri-plugin-clipboard-manager = "2"
+tauri-plugin-dialog = "2.8.4"
+sherpa-onnx = { version = "=2.0.3", default-features = false, features = ["shared"] }
+
+
+# Read the optimization guideline for more details: https://tauri.app/concept/size/#cargo-configuration
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true

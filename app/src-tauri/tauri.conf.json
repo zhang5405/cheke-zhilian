@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "车客智联",
+  "version": "0.1.1",
+  "identifier": "com.cheke.zhilian",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1800",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "车客智联",
+        "width": 1240,
+        "height": 820,
+        "minWidth": 1080,
+        "minHeight": 700
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "车客智联",
+    "copyright": "",
+    "shortDescription": "二手车销售的存量客户唤醒工具",
+    "longDescription": "导入微信聊天记录，用大模型分析客户画像，给车源配对、写话术。",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
+    "resources": {
+      "vendor/sherpa-onnx/onnxruntime.dll": "onnxruntime.dll",
+      "vendor/sherpa-onnx/onnxruntime_providers_shared.dll": "onnxruntime_providers_shared.dll",
+      "vendor/sherpa-onnx/sherpa-onnx-c-api.dll": "sherpa-onnx-c-api.dll",
+      "vendor/sherpa-onnx/sherpa-onnx-cxx-api.dll": "sherpa-onnx-cxx-api.dll"
+    },
+    "externalBin": ["binaries/cheke-engine"],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["SimpChinese"],
+        "displayLanguageSelector": false
+      }
+    }
+  }
+}

@@ -1,0 +1,174 @@
+[
+ {
+  "restore": true
+ },
+ {
+  "click": "设置"
+ },
+ {
+  "sleep": 1200
+ },
+ {
+  "select": "在本机跑"
+ },
+ {
+  "sleep": 600
+ },
+ {
+  "click": "保存"
+ },
+ {
+  "sleep": 1500
+ },
+ {
+  "dump": "l01_local_chosen.txt"
+ },
+ {
+  "shot": "l01_local_chosen.png"
+ },
+ {
+  "click": "下载模型"
+ },
+ {
+  "waitText": "已就绪",
+  "timeout": 900
+ },
+ {
+  "sleep": 1000
+ },
+ {
+  "shot": "l02_downloaded.png"
+ },
+ {
+  "click": "试一下能不能跑"
+ },
+ {
+  "waitEnabled": "再试一次",
+  "timeout": 180
+ },
+ {
+  "sleep": 600
+ },
+ {
+  "shot": "l03_probe.png"
+ },
+ {
+  "dump": "l03_probe.txt"
+ },
+ {
+  "click": "客户"
+ },
+ {
+  "sleep": 1000
+ },
+ {
+  "select": "客户库"
+ },
+ {
+  "sleep": 1200
+ },
+ {
+  "click": "转写语音"
+ },
+ {
+  "waitText": "转写完成",
+  "timeout": 180
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "dump": "l04_asr_result.txt"
+ },
+ {
+  "click": "知道了"
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "click": "张师傅"
+ },
+ {
+  "sleep": 1500
+ },
+ {
+  "shot": "l05_detail.png"
+ },
+ {
+  "dump": "l05_detail.txt"
+ },
+ {
+  "click": "关闭"
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "click": "分析全部未分析"
+ },
+ {
+  "waitEnabled": "开始分析",
+  "timeout": 15
+ },
+ {
+  "sleep": 600
+ },
+ {
+  "shot": "l06_confirm.png"
+ },
+ {
+  "dump": "l06_confirm.txt"
+ },
+ {
+  "click": "开始分析"
+ },
+ {
+  "waitText": "分析完成",
+  "timeout": 120
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "dump": "l07_stopped.txt"
+ },
+ {
+  "shot": "l07_stopped.png"
+ },
+ {
+  "click": "继续分析剩下的"
+ },
+ {
+  "waitEnabled": "开始分析",
+  "timeout": 15
+ },
+ {
+  "sleep": 600
+ },
+ {
+  "shot": "l08_confirm2.png"
+ },
+ {
+  "click": "开始分析"
+ },
+ {
+  "waitText": "分析完成",
+  "timeout": 300
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "dump": "l09_continued.txt"
+ },
+ {
+  "shot": "l09_continued.png"
+ },
+ {
+  "click": "知道了"
+ },
+ {
+  "close": true
+ }
+]

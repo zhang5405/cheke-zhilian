@@ -1,0 +1,20 @@
+# 统一换行符，避免跨平台提交时整文件变动
+* text=auto eol=lf
+
+# Windows 脚本与解决方案文件保留 CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+
+# 二进制文件
+*.png binary
+*.ico binary
+*.icns binary
+*.jpg binary
+*.gif binary
+*.webp binary
+*.silk binary
+*.xlsx binary
+*.docx binary
+*.exe binary
+*.dll binary
+*.onnx binary

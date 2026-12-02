@@ -1,0 +1,92 @@
+{
+  "protocol_version": 1,
+  "export_id": "baf161b5-dc2c-4676-8a98-f89f77ef0583",
+  "exported_at": "2026-11-27T13:18:49+08:00",
+  "out_dir": "fixtures/export",
+  "contact_ids": [
+    "wxid_bbb",
+    "wxid_ccc",
+    "wxid_ddd",
+    "wxid_aaa",
+    "wxid_member"
+  ],
+  "exported_messages": 18,
+  "media": {
+    "voice_files": 2,
+    "image_marks": 1,
+    "file_marks": 1,
+    "voice_missing": 1,
+    "media_dir": "media\\",
+    "voice_format": "silk_v3",
+    "voice_prefix_bytes": 1
+  },
+  "per_contact": [
+    {
+      "contact_id": "wxid_bbb",
+      "messages_exported": 2,
+      "message_range": [
+        "2026-11-22T00:00:00+08:00",
+        "2026-11-22T00:01:00+08:00"
+      ],
+      "resume_token": "rowid:2",
+      "status": "ok",
+      "file": "messages\\wxid_bbb.json",
+      "error": null,
+      "voice_missing": 0
+    },
+    {
+      "contact_id": "wxid_ccc",
+      "messages_exported": 3,
+      "message_range": [
+        "2026-10-28T00:00:00+08:00",
+        "2026-10-28T00:01:00+08:00"
+      ],
+      "resume_token": "rowid:3",
+      "status": "ok",
+      "file": "messages\\wxid_ccc.json",
+      "error": null,
+      "voice_missing": 0
+    },
+    {
+      "contact_id": "wxid_ddd",
+      "messages_exported": 2,
+      "message_range": [
+        "2026-06-30T00:00:50+08:00",
+        "2026-10-08T00:00:00+08:00"
+      ],
+      "resume_token": "rowid:2",
+      "status": "ok",
+      "file": "messages\\wxid_ddd.json",
+      "error": null,
+      "voice_missing": 0
+    },
+    {
+      "contact_id": "wxid_aaa",
+      "messages_exported": 8,
+      "message_range": [
+        "2026-06-30T00:00:00+08:00",
+        "2026-06-30T00:07:00+08:00"
+      ],
+      "resume_token": "rowid:8",
+      "status": "partial",
+      "file": "messages\\wxid_aaa.json",
+      "error": null,
+      "voice_missing": 1
+    },
+    {
+      "contact_id": "wxid_member",
+      "messages_exported": 3,
+      "message_range": [
+        "2026-06-30T00:00:10+08:00",
+        "2026-06-30T00:00:12+08:00"
+      ],
+      "resume_token": "rowid:2",
+      "status": "ok",
+      "file": "messages\\wxid_member.json",
+      "error": null,
+      "voice_missing": 0
+    }
+  ],
+  "warnings": [],
+  "errors": []
+}

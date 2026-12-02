@@ -1,0 +1,25 @@
+# 编译环境设置。默认值对本仓库开箱可用；换机器时按下面注释调整。
+
+# 编译输出目录（target）默认放在 src-tauri 下。
+# 如果你的项目路径里有中文，需要把 target 指到一个纯英文路径：
+#
+#   原因：加密库连着 OpenSSL 从源码编译时，openssl-sys 的构建脚本要用微软的 C 编译器
+#   展开头文件，输出的 #line 行里带着头文件的完整路径。路径里有中文时，编译器按系统
+#   编码（GBK）输出，而那个脚本认定输出必须是 UTF-8，一遇到中文就崩。
+#   项目本身放在中文路径下没问题，只要 target 目录是纯英文的。
+#
+# [build]
+# target-dir = "D:/cargo-target/cheke-zhilian"
+
+[env]
+# 配置 OpenSSL 需要一个完整的 Perl。Git 自带的不够（缺 ExtUtils::MakeMaker 等模块），
+# 装了 Strawberry Perl 的话在这里指给编译过程。它没有加进系统 PATH 时特别有用。
+# 在外面自己设好 PERL 环境变量也行，外面设的优先（force = false）。
+# PERL = { value = "D:/StrawberryPerl/perl/bin/perl.exe", force = false }
+# 不用汇编优化。用了就得再装一个 NASM，对本项目没意义
+OPENSSL_NO_ASM = { value = "1", force = false }
+# 本机语音识别的引擎（sherpa-onnx）链进来的是 DLL，编译时被放在编译输出目录里，正式程序和它在一起。
+# 测试程序在更深一层的目录里，而 Windows 会先找到系统目录里别的软件放的 onnxruntime.dll（版本不对，起不来）。
+# 所以跑测试时先过一个脚本，把这几个 DLL 拷到测试程序旁边。脚本按相对路径找，以 src-tauri 为当前目录。
+[target.x86_64-pc-windows-msvc]
+runner = ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "tools/test-runner.ps1"]

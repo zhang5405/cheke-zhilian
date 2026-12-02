@@ -1,0 +1,41 @@
+# 依赖与构建产物
+node_modules/
+app/node_modules/
+app/dist/
+dist/
+dist-ssr/
+app/src-tauri/target/
+app/src-tauri/gen/schemas/
+engine/build/
+engine/dist/
+app/src-tauri/binaries/*.exe
+*.tsbuildinfo
+
+# 打包用的第三方运行库（体积大，按 vendor 目录里的 README 自行下载）
+app/src-tauri/vendor/sherpa-onnx/*.dll
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 日志与临时文件
+*.log
+logs/
+*.local
+*.tmp
+
+# 本地配置与密钥，任何情况下都不要提交
+.env
+.env.*
+*.key
+all_keys.json
+
+# 编辑器
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.swp

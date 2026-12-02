@@ -1,0 +1,200 @@
+[
+ {
+  "restore": true
+ },
+ {
+  "click": "车源"
+ },
+ {
+  "sleep": 1200
+ },
+ {
+  "shot": "v01_empty.png"
+ },
+ {
+  "click": "手动录入"
+ },
+ {
+  "fill": "一句话",
+  "value": "19年卡罗拉 1.2T 白 6万公里 7.5万"
+ },
+ {
+  "waitEnabled": "认一下",
+  "timeout": 15
+ },
+ {
+  "click": "认一下"
+ },
+ {
+  "waitText": "认出来的填在下面了，看一眼，不对的直接改。",
+  "timeout": 15
+ },
+ {
+  "sleep": 600
+ },
+ {
+  "dump": "v_form.txt"
+ },
+ {
+  "shot": "v02_form.png"
+ },
+ {
+  "click": "加进车源"
+ },
+ {
+  "waitText": "19年卡罗拉 1.2T 白 6万公里 7.5万",
+  "timeout": 15
+ },
+ {
+  "sleep": 600
+ },
+ {
+  "shot": "v03_added.png"
+ },
+ {
+  "click": "导入表格"
+ },
+ {
+  "waitEnabled": "选择表格",
+  "timeout": 15
+ },
+ {
+  "click": "选择表格"
+ },
+ {
+  "file": "<REPO_ROOT>\\app\\fixtures\\vehicles.xlsx",
+  "timeout": 40
+ },
+ {
+  "waitText": "指一下哪一列对哪一项",
+  "timeout": 60
+ },
+ {
+  "sleep": 2000
+ },
+ {
+  "dump": "v_map.txt"
+ },
+ {
+  "shot": "v04_map.png"
+ },
+ {
+  "click": "导入这些行"
+ },
+ {
+  "waitText": "导进去了",
+  "timeout": 60
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "dump": "v_result.txt"
+ },
+ {
+  "shot": "v05_result.png"
+ },
+ {
+  "click": "知道了"
+ },
+ {
+  "sleep": 1000
+ },
+ {
+  "dump": "v_list.txt"
+ },
+ {
+  "shot": "v06_list.png"
+ },
+ {
+  "click": "找客户"
+ },
+ {
+  "sleep": 1800
+ },
+ {
+  "dump": "v_match_vehicle.txt"
+ },
+ {
+  "shot": "v07_match_vehicle.png"
+ },
+ {
+  "select": "人找车"
+ },
+ {
+  "sleep": 1800
+ },
+ {
+  "dump": "v_match_customer.txt"
+ },
+ {
+  "shot": "v08_match_customer.png"
+ },
+ {
+  "click": "客户"
+ },
+ {
+  "sleep": 1000
+ },
+ {
+  "select": "客户库"
+ },
+ {
+  "sleep": 1200
+ },
+ {
+  "click": "张师傅"
+ },
+ {
+  "waitEnabled": "给他找车",
+  "timeout": 20
+ },
+ {
+  "click": "给他找车"
+ },
+ {
+  "sleep": 1800
+ },
+ {
+  "shot": "v09_match_zhang.png"
+ },
+ {
+  "click": "车源"
+ },
+ {
+  "sleep": 1000
+ },
+ {
+  "click": "标为已售"
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "shot": "v10_confirm.png"
+ },
+ {
+  "click": "确定"
+ },
+ {
+  "sleep": 1000
+ },
+ {
+  "shot": "v11_sold.png"
+ },
+ {
+  "click": "设置"
+ },
+ {
+  "sleep": 1200
+ },
+ {
+  "shot": "v12_settings.png"
+ },
+ {
+  "dump": "v_settings.txt"
+ },
+ {
+  "close": true
+ }
+]

@@ -1,0 +1,199 @@
+[
+ {
+  "restore": true
+ },
+ {
+  "click": "车源"
+ },
+ {
+  "sleep": 1500
+ },
+ {
+  "click": "粘贴一段话"
+ },
+ {
+  "fill": "车单文字",
+  "value": "19年卡罗拉 1.2T 白 6万公里 7.5万，一手车\n五菱宏光 2021年 3.9万公里 4万 银色 能装"
+ },
+ {
+  "sleep": 500
+ },
+ {
+  "waitEnabled": "把选中的加进车源",
+  "timeout": 60
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "shot": "s00_pasted.png"
+ },
+ {
+  "sleep": 500
+ },
+ {
+  "click": "把选中的加进车源"
+ },
+ {
+  "waitText": "重新粘贴",
+  "timeout": 60
+ },
+ {
+  "sleep": 600
+ },
+ {
+  "click": "把选中的加进车源"
+ },
+ {
+  "waitText": "加进去 2 台。点车名能改。",
+  "timeout": 30
+ },
+ {
+  "sleep": 1200
+ },
+ {
+  "shot": "s01_pasted_added.png"
+ },
+ {
+  "click": "话术"
+ },
+ {
+  "sleep": 1500
+ },
+ {
+  "shot": "s02_start.png"
+ },
+ {
+  "select": "新车到店"
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "shot": "s03_form.png"
+ },
+ {
+  "click": "写话术"
+ },
+ {
+  "sleep": 1600
+ },
+ {
+  "shot": "s04_streaming.png"
+ },
+ {
+  "waitText": "fake-chat",
+  "timeout": 90
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "dump": "s_result.txt"
+ },
+ {
+  "shot": "s05_result.png"
+ },
+ {
+  "click": "复制价格型"
+ },
+ {
+  "waitText": "复制了。切到微信，粘贴就能发。",
+  "timeout": 10
+ },
+ {
+  "click": "收藏价格型"
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "select": "已回"
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "dump": "s_marked.txt"
+ },
+ {
+  "click": "改一改情感型"
+ },
+ {
+  "waitEnabled": "改好了",
+  "timeout": 10
+ },
+ {
+  "fill": "改情感型",
+  "value": "张师傅，改过的一句话。"
+ },
+ {
+  "click": "改好了"
+ },
+ {
+  "waitText": "张师傅，改过的一句话。",
+  "timeout": 10
+ },
+ {
+  "sleep": 600
+ },
+ {
+  "shot": "s06_edited.png"
+ },
+ {
+  "click": "客户"
+ },
+ {
+  "sleep": 1000
+ },
+ {
+  "select": "客户库"
+ },
+ {
+  "sleep": 1000
+ },
+ {
+  "click": "张师傅"
+ },
+ {
+  "waitText": "历史话术",
+  "timeout": 20
+ },
+ {
+  "sleep": 1200
+ },
+ {
+  "shot": "s07_detail.png"
+ },
+ {
+  "click": "写一条话术"
+ },
+ {
+  "sleep": 1500
+ },
+ {
+  "shot": "s08_from_detail.png"
+ },
+ {
+  "click": "设置"
+ },
+ {
+  "sleep": 1200
+ },
+ {
+  "click": "更新向量"
+ },
+ {
+  "waitText": "向量更新好了",
+  "timeout": 60
+ },
+ {
+  "sleep": 800
+ },
+ {
+  "dump": "s_vector.txt"
+ },
+ {
+  "close": true
+ }
+]
